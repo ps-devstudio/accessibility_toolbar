@@ -18,39 +18,39 @@
         data-button-icon-color="{buttonIconColor}" data-report-background="{reportBackground}"
         data-report-foreground="{reportForeground}" data-report-icon-color="{reportIconColor}">
 
-        <button type="button" class="at-launcher" aria-label="Barrierefreiheits-Menü öffnen" aria-expanded="false" aria-controls="at-panel">
+        <button type="button" class="at-launcher" aria-label="{f:translate(key: 'launcher.open', extensionName: 'AccessibilityToolbar')}" aria-expanded="false" aria-controls="at-panel">
             <i:icon iconfig="bi1:,universal-access" preferredRenderTypes="svgInline" additionalAttributes="{aria-hidden: 'true'}" />
         </button>
 
-        <section id="at-panel" class="at-panel" role="dialog" aria-modal="false" aria-label="Barrierefreiheit" hidden>
+        <section id="at-panel" class="at-panel" role="dialog" aria-modal="false" aria-label="{f:translate(key: 'panel.title', extensionName: 'AccessibilityToolbar')}" hidden>
             <header class="at-header">
-                <button type="button" class="at-close" aria-label="Barrierefreiheits-Menü schließen">
+                <button type="button" class="at-close" aria-label="{f:translate(key: 'panel.close', extensionName: 'AccessibilityToolbar')}">
                     <i:icon iconfig="bi1:,x-lg" preferredRenderTypes="svgInline" additionalAttributes="{aria-hidden: 'true'}" />
                 </button>
-                <h2>Barrierefreiheit</h2>
+                <h2>{f:translate(key: 'panel.title', extensionName: 'AccessibilityToolbar')}</h2>
             </header>
 
             <div class="at-grid">
-                <f:render partial="Toolbar/Control" arguments="{feature: 'textSize', label: 'Text vergrößern', icon: 'zoom-in'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'contrast', label: 'Hoher Kontrast', icon: 'circle-half'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'invert', label: 'Farben invertieren', icon: 'circle-half'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'monochrome', label: 'Monochrom', icon: 'circle'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'lowSaturation', label: 'Niedrige Sättigung', icon: 'droplet-half'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'highSaturation', label: 'Hohe Sättigung', icon: 'droplet-fill'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'underlineLinks', label: 'Links unterstreichen', icon: 'link-45deg'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'readableFont', label: 'Lesefreundliche Schrift', icon: 'fonts'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'stopAnimations', label: 'Animationen aus', icon: 'pause-circle'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'largeCursor', label: 'Großer Cursor', icon: 'cursor'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'highlightHeadings', label: 'Überschriften hervorheben', icon: 'type-h1'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'readingGuide', label: 'Leseführung', icon: 'eyeglasses'}" />
-                <f:render partial="Toolbar/Control" arguments="{feature: 'hideImages', label: 'Bilder ausblenden', icon: 'card-image'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'textSize', icon: 'zoom-in'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'contrast', icon: 'circle-half'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'invert', icon: 'circle-half'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'monochrome', icon: 'circle'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'lowSaturation', icon: 'droplet-half'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'highSaturation', icon: 'droplet-fill'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'underlineLinks', icon: 'link-45deg'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'readableFont', icon: 'fonts'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'stopAnimations', icon: 'pause-circle'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'largeCursor', icon: 'cursor'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'highlightHeadings', icon: 'type-h1'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'readingGuide', icon: 'eyeglasses'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'hideImages', icon: 'card-image'}" />
                 <f:if condition="{reportUrl}">
                     <a class="at-button at-report" data-feature="report" href="{reportUrl}" target="_blank" rel="noopener noreferrer">
                         <i:icon iconfig="bi1:,chat-square-text" preferredRenderTypes="svgInline" additionalAttributes="{class: 'at-icon', aria-hidden: 'true'}" />
-                        <span>Problem melden</span>
+                        <span>{f:translate(key: 'feature.report', extensionName: 'AccessibilityToolbar')}</span>
                     </a>
                 </f:if>
-                <f:render partial="Toolbar/Control" arguments="{feature: 'reset', label: 'Zurücksetzen', icon: 'arrow-counterclockwise'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'reset', icon: 'arrow-counterclockwise'}" />
             </div>
         </section>
 

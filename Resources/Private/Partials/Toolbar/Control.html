@@ -1,6 +1,6 @@
-<html xmlns:i="http://typo3.org/ns/Quellenform/Iconpack/ViewHelpers" data-namespace-typo3-fluid="true">
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:i="http://typo3.org/ns/Quellenform/Iconpack/ViewHelpers" data-namespace-typo3-fluid="true">
 <button type="button" class="at-button" data-feature="{feature}" aria-pressed="false">
     <i:icon iconfig="bi1:,{icon}" preferredRenderTypes="svgInline" additionalAttributes="{class: 'at-icon', aria-hidden: 'true'}" />
-    <span>{label}</span>
+    <span><f:translate key="feature.{feature}" extensionName="AccessibilityToolbar" /></span>
 </button>
 </html>

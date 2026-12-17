@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="EXT:accessibility_toolbar/Resources/Private/Language/locallang.xlf">
+        <body>
+            <trans-unit id="launcher.open" resname="launcher.open">
+                <source>Open accessibility menu</source>
+                <target>Barrierefreiheits-Menü öffnen</target>
+            </trans-unit>
+            <trans-unit id="panel.title" resname="panel.title">
+                <source>Accessibility</source>
+                <target>Barrierefreiheit</target>
+            </trans-unit>
+            <trans-unit id="panel.close" resname="panel.close">
+                <source>Close accessibility menu</source>
+                <target>Barrierefreiheits-Menü schließen</target>
+            </trans-unit>
+            <trans-unit id="feature.textSize" resname="feature.textSize">
+                <source>Larger text</source>
+                <target>Text vergrößern</target>
+            </trans-unit>
+            <trans-unit id="feature.contrast" resname="feature.contrast">
+                <source>High contrast</source>
+                <target>Hoher Kontrast</target>
+            </trans-unit>
+            <trans-unit id="feature.invert" resname="feature.invert">
+                <source>Invert colours</source>
+                <target>Farben invertieren</target>
+            </trans-unit>
+            <trans-unit id="feature.monochrome" resname="feature.monochrome">
+                <source>Monochrome</source>
+                <target>Monochrom</target>
+            </trans-unit>
+            <trans-unit id="feature.lowSaturation" resname="feature.lowSaturation">
+                <source>Low saturation</source>
+                <target>Niedrige Sättigung</target>
+            </trans-unit>
+            <trans-unit id="feature.highSaturation" resname="feature.highSaturation">
+                <source>High saturation</source>
+                <target>Hohe Sättigung</target>
+            </trans-unit>
+            <trans-unit id="feature.underlineLinks" resname="feature.underlineLinks">
+                <source>Underline links</source>
+                <target>Links unterstreichen</target>
+            </trans-unit>
+            <trans-unit id="feature.readableFont" resname="feature.readableFont">
+                <source>Readable font</source>
+                <target>Lesefreundliche Schrift</target>
+            </trans-unit>
+            <trans-unit id="feature.stopAnimations" resname="feature.stopAnimations">
+                <source>Stop animations</source>
+                <target>Animationen aus</target>
+            </trans-unit>
+            <trans-unit id="feature.largeCursor" resname="feature.largeCursor">
+                <source>Large cursor</source>
+                <target>Großer Cursor</target>
+            </trans-unit>
+            <trans-unit id="feature.highlightHeadings" resname="feature.highlightHeadings">
+                <source>Highlight headings</source>
+                <target>Überschriften hervorheben</target>
+            </trans-unit>
+            <trans-unit id="feature.readingGuide" resname="feature.readingGuide">
+                <source>Reading guide</source>
+                <target>Leseführung</target>
+            </trans-unit>
+            <trans-unit id="feature.hideImages" resname="feature.hideImages">
+                <source>Hide images</source>
+                <target>Bilder ausblenden</target>
+            </trans-unit>
+            <trans-unit id="feature.report" resname="feature.report">
+                <source>Report a problem</source>
+                <target>Problem melden</target>
+            </trans-unit>
+            <trans-unit id="feature.reset" resname="feature.reset">
+                <source>Reset</source>
+                <target>Zurücksetzen</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

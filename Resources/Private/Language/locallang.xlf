@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" datatype="plaintext" original="EXT:accessibility_toolbar/Resources/Private/Language/locallang.xlf">
+        <body>
+            <trans-unit id="launcher.open" resname="launcher.open">
+                <source>Open accessibility menu</source>
+            </trans-unit>
+            <trans-unit id="panel.title" resname="panel.title">
+                <source>Accessibility</source>
+            </trans-unit>
+            <trans-unit id="panel.close" resname="panel.close">
+                <source>Close accessibility menu</source>
+            </trans-unit>
+            <trans-unit id="feature.textSize" resname="feature.textSize">
+                <source>Larger text</source>
+            </trans-unit>
+            <trans-unit id="feature.contrast" resname="feature.contrast">
+                <source>High contrast</source>
+            </trans-unit>
+            <trans-unit id="feature.invert" resname="feature.invert">
+                <source>Invert colours</source>
+            </trans-unit>
+            <trans-unit id="feature.monochrome" resname="feature.monochrome">
+                <source>Monochrome</source>
+            </trans-unit>
+            <trans-unit id="feature.lowSaturation" resname="feature.lowSaturation">
+                <source>Low saturation</source>
+            </trans-unit>
+            <trans-unit id="feature.highSaturation" resname="feature.highSaturation">
+                <source>High saturation</source>
+            </trans-unit>
+            <trans-unit id="feature.underlineLinks" resname="feature.underlineLinks">
+                <source>Underline links</source>
+            </trans-unit>
+            <trans-unit id="feature.readableFont" resname="feature.readableFont">
+                <source>Readable font</source>
+            </trans-unit>
+            <trans-unit id="feature.stopAnimations" resname="feature.stopAnimations">
+                <source>Stop animations</source>
+            </trans-unit>
+            <trans-unit id="feature.largeCursor" resname="feature.largeCursor">
+                <source>Large cursor</source>
+            </trans-unit>
+            <trans-unit id="feature.highlightHeadings" resname="feature.highlightHeadings">
+                <source>Highlight headings</source>
+            </trans-unit>
+            <trans-unit id="feature.readingGuide" resname="feature.readingGuide">
+                <source>Reading guide</source>
+            </trans-unit>
+            <trans-unit id="feature.hideImages" resname="feature.hideImages">
+                <source>Hide images</source>
+            </trans-unit>
+            <trans-unit id="feature.report" resname="feature.report">
+                <source>Report a problem</source>
+            </trans-unit>
+            <trans-unit id="feature.reset" resname="feature.reset">
+                <source>Reset</source>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>
