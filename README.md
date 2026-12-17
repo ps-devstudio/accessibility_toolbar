@@ -2,7 +2,7 @@
 
 Frontend accessibility controls for TYPO3 v13.4+. Installing and activating the extension includes its TypoScript automatically. Fluid renders the toolbar structure and uses the Bootstrap icons supplied by `iconpack_bootstrap`; JavaScript only handles interactions and saved states. The launcher appears on the left by default.
 
-The toolbar uses a monochrome palette with the `$primaryColor` SCSS value from `schubertlied` as its accent. The theme stylesheet publishes it as `--at-brand-color`; the launcher, heading, close control, and button labels use that accent while the control surfaces stay neutral gray. You can override these colors through the toolbar constants.
+The toolbar uses a neutral gray palette with one accent color. The accent is read from the CSS custom property `--at-brand-color` (fallback `#505050`); the launcher, heading, close control and button labels use it while the control surfaces stay neutral gray. Set `--at-brand-color` in your theme stylesheet (e.g. `:root { --at-brand-color: #0d6efd; }`) or override the colors through the toolbar constants.
 
 ## Configuration
 
@@ -28,6 +28,17 @@ Supported settings are defined in `Configuration/TypoScript/constants.typoscript
 Available feature IDs: `textSize`, `contrast`, `invert`, `monochrome`, `lowSaturation`, `highSaturation`, `underlineLinks`, `readableFont`, `stopAnimations`, `largeCursor`, `highlightHeadings`, `readingGuide`, `hideImages`, `report`, and `reset`.
 
 The report button is only rendered if a `reportUrl` is set. Persistence uses browser local storage and can be disabled with `persistSettings = 0`. If `persistWithoutConsent = 0`, settings are not stored by this version.
+
+## Translations
+
+All labels are in `Resources/Private/Language/locallang.xlf` (English) with a German translation in `de.locallang.xlf`. To add another language or change wording for a site, register an override file in your site package's `ext_localconf.php`:
+
+```php
+$GLOBALS['TYPO3_CONF_VARS']['SYS']['locallangXMLOverride']['EXT:accessibility_toolbar/Resources/Private/Language/locallang.xlf'][]
+    = 'EXT:my_sitepackage/Resources/Private/Language/accessibility_toolbar.xlf';
+```
+
+Language variants of the override file (e.g. `fr.accessibility_toolbar.xlf` next to it) are picked up automatically. The labels follow the language of the current site language.
 
 ## Notes
 
