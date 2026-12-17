@@ -1,0 +1,78 @@
+page.includeCSS.accessibilityToolbar = EXT:accessibility_toolbar/Resources/Public/Css/toolbar.css
+page.includeJSFooter.accessibilityToolbar = EXT:accessibility_toolbar/Resources/Public/JavaScript/toolbar.js
+page.includeJSFooter.accessibilityToolbar {
+  defer = 1
+}
+
+page.footerData.950 = FLUIDTEMPLATE
+page.footerData.950 {
+  templateName = Toolbar
+  templateRootPaths.10 = EXT:accessibility_toolbar/Resources/Private/Templates/
+  partialRootPaths.10 = EXT:accessibility_toolbar/Resources/Private/Partials/
+  variables {
+    enabled = TEXT
+    enabled.value = {$plugin.tx_accessibilitytoolbar.settings.enabled}
+    position = TEXT
+    position.value = {$plugin.tx_accessibilitytoolbar.settings.position}
+    appearance = TEXT
+    appearance.value = {$plugin.tx_accessibilitytoolbar.settings.appearance}
+    radius = TEXT
+    radius.value = {$plugin.tx_accessibilitytoolbar.settings.radius}
+    desktopHeight = TEXT
+    desktopHeight.value = {$plugin.tx_accessibilitytoolbar.settings.desktopHeight}
+    mobileHeight = TEXT
+    mobileHeight.value = {$plugin.tx_accessibilitytoolbar.settings.mobileHeight}
+    toolbarZIndex = TEXT
+    toolbarZIndex.value = {$plugin.tx_accessibilitytoolbar.settings.toolbarZIndex}
+    contrastLevel = TEXT
+    contrastLevel.value = {$plugin.tx_accessibilitytoolbar.settings.contrastLevel}
+    contrastExcludeClasses = TEXT
+    contrastExcludeClasses.value = {$plugin.tx_accessibilitytoolbar.settings.contrastExcludeClasses}
+    persistSettings = TEXT
+    persistSettings.value = {$plugin.tx_accessibilitytoolbar.settings.persistSettings}
+    persistWithoutConsent = TEXT
+    persistWithoutConsent.value = {$plugin.tx_accessibilitytoolbar.settings.persistWithoutConsent}
+    enabledFeatures = TEXT
+    enabledFeatures.value = {$plugin.tx_accessibilitytoolbar.settings.enabledFeatures}
+    reportUrl = TEXT
+    reportUrl.value = {$plugin.tx_accessibilitytoolbar.settings.reportUrl}
+    initiallyOpen = TEXT
+    initiallyOpen.value = {$plugin.tx_accessibilitytoolbar.settings.initiallyOpen}
+    launcherIcon = TEXT
+    launcherIcon.value = {$plugin.tx_accessibilitytoolbar.settings.launcherIcon}
+    launcherZIndex = TEXT
+    launcherZIndex.value = {$plugin.tx_accessibilitytoolbar.settings.launcherZIndex}
+    offsetX = TEXT
+    offsetX.value = {$plugin.tx_accessibilitytoolbar.settings.offsetX}
+    offsetY = TEXT
+    offsetY.value = {$plugin.tx_accessibilitytoolbar.settings.offsetY}
+    launcherRadius = TEXT
+    launcherRadius.value = {$plugin.tx_accessibilitytoolbar.settings.launcherRadius}
+    launcherBackground = TEXT
+    launcherBackground.value = {$plugin.tx_accessibilitytoolbar.settings.launcherBackground}
+    launcherForeground = TEXT
+    launcherForeground.value = {$plugin.tx_accessibilitytoolbar.settings.launcherForeground}
+    panelBackground = TEXT
+    panelBackground.value = {$plugin.tx_accessibilitytoolbar.settings.panelBackground}
+    titleBackground = TEXT
+    titleBackground.value = {$plugin.tx_accessibilitytoolbar.settings.titleBackground}
+    titleForeground = TEXT
+    titleForeground.value = {$plugin.tx_accessibilitytoolbar.settings.titleForeground}
+    closeBackground = TEXT
+    closeBackground.value = {$plugin.tx_accessibilitytoolbar.settings.closeBackground}
+    closeForeground = TEXT
+    closeForeground.value = {$plugin.tx_accessibilitytoolbar.settings.closeForeground}
+    buttonBackground = TEXT
+    buttonBackground.value = {$plugin.tx_accessibilitytoolbar.settings.buttonBackground}
+    buttonForeground = TEXT
+    buttonForeground.value = {$plugin.tx_accessibilitytoolbar.settings.buttonForeground}
+    buttonIconColor = TEXT
+    buttonIconColor.value = {$plugin.tx_accessibilitytoolbar.settings.buttonIconColor}
+    reportBackground = TEXT
+    reportBackground.value = {$plugin.tx_accessibilitytoolbar.settings.reportBackground}
+    reportForeground = TEXT
+    reportForeground.value = {$plugin.tx_accessibilitytoolbar.settings.reportForeground}
+    reportIconColor = TEXT
+    reportIconColor.value = {$plugin.tx_accessibilitytoolbar.settings.reportIconColor}
+  }
+}

@@ -1,0 +1,36 @@
+plugin.tx_accessibilitytoolbar {
+  settings {
+    enabled = 1
+    position = left
+    appearance = large
+    radius = 4px
+    desktopHeight = 700px
+    mobileHeight = 90vh
+    toolbarZIndex = 2000
+    contrastLevel = AA
+    contrastExcludeClasses = no-contrast,decorative
+    persistSettings = 1
+    persistWithoutConsent = 1
+    enabledFeatures = textSize,contrast,invert,monochrome,lowSaturation,highSaturation,underlineLinks,readableFont,stopAnimations,largeCursor,highlightHeadings,readingGuide,hideImages,report,reset
+    reportUrl =
+    initiallyOpen = 0
+    launcherIcon = human
+    launcherZIndex = 1000
+    offsetX = 12px
+    offsetY = 12px
+    launcherRadius = 30px
+    launcherBackground = var(--at-brand-color, #505050)
+    launcherForeground = #ffffff
+    panelBackground = #ffffff
+    titleBackground = var(--at-brand-color, #505050)
+    titleForeground = #ffffff
+    closeBackground = #ffffff
+    closeForeground = var(--at-brand-color, #505050)
+    buttonBackground = #f2f4f7
+    buttonForeground = var(--at-brand-color, #505050)
+    buttonIconColor = var(--at-brand-color, #505050)
+    reportBackground = #ffe9e9
+    reportForeground = #3f0202
+    reportIconColor = #3f0202
+  }
+}

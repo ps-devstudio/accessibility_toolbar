@@ -1,0 +1,60 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers"
+    xmlns:i="http://typo3.org/ns/Quellenform/Iconpack/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:if condition="{enabled} == 1">
+    <div data-accessibility-toolbar
+        class="at-root at-{position} at-{appearance}"
+        data-position="{position}" data-appearance="{appearance}"
+        data-radius="{radius}" data-desktop-height="{desktopHeight}" data-mobile-height="{mobileHeight}"
+        data-toolbar-z-index="{toolbarZIndex}" data-contrast-level="{contrastLevel}"
+        data-contrast-exclude-classes="{contrastExcludeClasses}" data-persist-settings="{persistSettings}"
+        data-persist-without-consent="{persistWithoutConsent}" data-features="{enabledFeatures}"
+        data-report-url="{reportUrl}" data-initially-open="{initiallyOpen}" data-launcher-icon="{launcherIcon}"
+        data-launcher-z-index="{launcherZIndex}" data-offset-x="{offsetX}" data-offset-y="{offsetY}"
+        data-launcher-radius="{launcherRadius}" data-launcher-background="{launcherBackground}"
+        data-launcher-foreground="{launcherForeground}" data-panel-background="{panelBackground}"
+        data-title-background="{titleBackground}" data-title-foreground="{titleForeground}"
+        data-close-background="{closeBackground}" data-close-foreground="{closeForeground}"
+        data-button-background="{buttonBackground}" data-button-foreground="{buttonForeground}"
+        data-button-icon-color="{buttonIconColor}" data-report-background="{reportBackground}"
+        data-report-foreground="{reportForeground}" data-report-icon-color="{reportIconColor}">
+
+        <button type="button" class="at-launcher" aria-label="Barrierefreiheits-Menü öffnen" aria-expanded="false" aria-controls="at-panel">
+            <i:icon iconfig="bi1:,universal-access" preferredRenderTypes="svgInline" additionalAttributes="{aria-hidden: 'true'}" />
+        </button>
+
+        <section id="at-panel" class="at-panel" role="dialog" aria-modal="false" aria-label="Barrierefreiheit" hidden>
+            <header class="at-header">
+                <button type="button" class="at-close" aria-label="Barrierefreiheits-Menü schließen">
+                    <i:icon iconfig="bi1:,x-lg" preferredRenderTypes="svgInline" additionalAttributes="{aria-hidden: 'true'}" />
+                </button>
+                <h2>Barrierefreiheit</h2>
+            </header>
+
+            <div class="at-grid">
+                <f:render partial="Toolbar/Control" arguments="{feature: 'textSize', label: 'Text vergrößern', icon: 'zoom-in'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'contrast', label: 'Hoher Kontrast', icon: 'circle-half'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'invert', label: 'Farben invertieren', icon: 'circle-half'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'monochrome', label: 'Monochrom', icon: 'circle'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'lowSaturation', label: 'Niedrige Sättigung', icon: 'droplet-half'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'highSaturation', label: 'Hohe Sättigung', icon: 'droplet-fill'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'underlineLinks', label: 'Links unterstreichen', icon: 'link-45deg'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'readableFont', label: 'Lesefreundliche Schrift', icon: 'fonts'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'stopAnimations', label: 'Animationen aus', icon: 'pause-circle'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'largeCursor', label: 'Großer Cursor', icon: 'cursor'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'highlightHeadings', label: 'Überschriften hervorheben', icon: 'type-h1'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'readingGuide', label: 'Leseführung', icon: 'eyeglasses'}" />
+                <f:render partial="Toolbar/Control" arguments="{feature: 'hideImages', label: 'Bilder ausblenden', icon: 'card-image'}" />
+                <f:if condition="{reportUrl}">
+                    <a class="at-button at-report" data-feature="report" href="{reportUrl}" target="_blank" rel="noopener noreferrer">
+                        <i:icon iconfig="bi1:,chat-square-text" preferredRenderTypes="svgInline" additionalAttributes="{class: 'at-icon', aria-hidden: 'true'}" />
+                        <span>Problem melden</span>
+                    </a>
+                </f:if>
+                <f:render partial="Toolbar/Control" arguments="{feature: 'reset', label: 'Zurücksetzen', icon: 'arrow-counterclockwise'}" />
+            </div>
+        </section>
+
+        <div class="at-reading-guide" hidden aria-hidden="true"></div>
+    </div>
+</f:if>
+</html>
